@@ -1,0 +1,15 @@
+# Gowin generated
+impl/
+*.gprj.user
+*.rpt
+*.log
+
+# Simulation
+*.out
+*.vcd
+*.vvp
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
